@@ -2,7 +2,7 @@
 
 **Send a file through light, two QR codes at a time.**
 
-Live: <https://denlopen.github.io/huecast/>. Open **Send** on a computer and **Receive** on a phone.
+Live: <https://mannnfiqq.github.io/huecast/>. Open **Send** on a computer and **Receive** on a phone.
 
 Huecast shows a file as a looping stream of QR codes. In **green + magenta** mode, every frame carries two codes at once: one drawn in the screen's green light, the other in its red + blue (magenta) light. The phone camera pulls the two colours apart and reads both codes. There's no network, no app and no pairing, and the file is checked with SHA-256 when it arrives.
 
