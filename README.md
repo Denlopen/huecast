@@ -67,7 +67,7 @@ All three are vendored in `vendor/` so the app works offline. Everything else is
 
 ## Background and disclosure
 
-- The colour-channel idea, and the lessons about it (calibrate on every frame, dim the white border, keep one large code rather than a grid, green + magenta survives phone video better than RGB), come from the author's own earlier experiments.
+- The colour-channel idea, and the lessons about it (calibrate on every frame, dim the white border, keep one large code rather than a grid), come from the author's own earlier experiments. On a real phone, three colours (RGB) turned out fastest, with green + magenta as the more robust fallback.
 - Huecast is a fresh implementation written during the ILMUcode: Jom Bina Hackathon build week (1–8 Dec 2026), with its own file format and colour calibration.
 - **AI assistance:** Code written with an AI coding assistant under our direction; the idea, decisions and all real-phone testing are by our team.
 
