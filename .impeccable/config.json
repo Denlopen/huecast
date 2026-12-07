@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-07T17:06:41.832Z",
+        "reason": "agent triage: .table-wrap is a scroll wrapper; every th/td carries 8-16px padding (style.css th,td / #results th,#results td), so text is inset from the border"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "receive.html"
+        ],
+        "createdAt": "2026-12-07T17:06:42.053Z",
+        "reason": "agent triage: .table-wrap is a scroll wrapper; every th/td carries 8-16px padding (style.css th,td / #results th,#results td), so text is inset from the border"
+      }
+    ]
+  }
+}

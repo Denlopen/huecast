@@ -1,19 +1,72 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Huecast — files through light, in colour</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css?v=16"></head><body><header><a href="./"><svg width="28" height="28" viewBox="-40 -10 480 420" aria-hidden="true"><circle cx="150" cy="200" r="130" fill="#36e07a"/><circle cx="250" cy="200" r="130" fill="#e040fb" style="mix-blend-mode:screen"/></svg>Huecast</a><nav><a href="send.html">Send</a><a href="receive.html">Receive</a></nav></header>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#23263b">
+<meta name="description" content="Send a file from a computer screen to a phone camera as colour QR codes. No network, no app, no pairing.">
+<title>Huecast — files through light, in colour</title>
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css?v=17">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="./"><svg class="mark" viewBox="-40 -10 480 420" aria-hidden="true"><circle class="g" cx="150" cy="200" r="130"/><circle class="m" cx="250" cy="200" r="130"/></svg>Huecast</a>
+  <nav class="site-nav" aria-label="Main"><a href="send.html">Send</a><a href="receive.html">Receive</a></nav>
+</header>
 <main>
-  <div class="panel">
-    <h1 style="margin-top:0">Send a file through light, two QR codes at a time.</h1>
-    <p>Huecast shows a file as a stream of QR codes. In <b>green + magenta</b> mode, every frame carries two codes at once: one in the screen's green light and one in its red + blue light. A phone camera pulls the colours apart and reads both. No network, no app, no pairing. The file is checked with SHA-256 when it arrives.</p>
-    <p class="big"><a href="send.html">Send (on a computer)</a><a href="receive.html">Receive (on a phone)</a></p>
-  </div>
-  <div class="panel">
-    <h2 style="margin-top:0">How to use</h2>
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>Send a file through light, two QR codes at a time.</h1>
+      <p class="lede">Huecast shows a file as a stream of colour QR codes on one screen. A phone camera pulls the colours apart, reads every code and checks the file with SHA-256. No network, no app, no pairing.</p>
+      <p class="actions"><a class="btn btn-primary" href="send.html">Send (on a computer)</a><a class="btn" href="receive.html">Receive (on a phone)</a></p>
+    </div>
+    <figure class="channels">
+      <div class="frame" role="img" aria-label="A green QR code and a magenta QR code slide together into one frame.">
+        <svg viewBox="0 0 21 21" aria-hidden="true"><path class="lg" d="M0 0h7v1h-7zM8 0h5v1h-5zM14 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM10 1h1v1h-1zM12 1h1v1h-1zM14 1h1v1h-1zM20 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h2v1h-2zM12 2h1v1h-1zM14 2h1v1h-1zM16 2h3v1h-3zM20 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM12 3h1v1h-1zM14 3h1v1h-1zM16 3h3v1h-3zM20 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM10 4h3v1h-3zM14 4h1v1h-1zM16 4h3v1h-3zM20 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM10 5h1v1h-1zM14 5h1v1h-1zM20 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h7v1h-7zM8 7h1v1h-1zM10 7h1v1h-1zM0 8h2v1h-2zM6 8h1v1h-1zM8 8h1v1h-1zM10 8h5v1h-5zM17 8h1v1h-1zM0 9h5v1h-5zM8 9h1v1h-1zM11 9h1v1h-1zM16 9h2v1h-2zM19 9h1v1h-1zM1 10h2v1h-2zM5 10h3v1h-3zM10 10h1v1h-1zM14 10h1v1h-1zM16 10h2v1h-2zM1 11h1v1h-1zM4 11h2v1h-2zM7 11h1v1h-1zM9 11h3v1h-3zM13 11h2v1h-2zM17 11h1v1h-1zM1 12h4v1h-4zM6 12h2v1h-2zM10 12h1v1h-1zM14 12h1v1h-1zM16 12h2v1h-2zM9 13h1v1h-1zM14 13h1v1h-1zM18 13h3v1h-3zM0 14h7v1h-7zM9 14h1v1h-1zM12 14h1v1h-1zM14 14h1v1h-1zM18 14h2v1h-2zM0 15h1v1h-1zM6 15h1v1h-1zM8 15h1v1h-1zM11 15h1v1h-1zM15 15h3v1h-3zM19 15h2v1h-2zM0 16h1v1h-1zM2 16h3v1h-3zM6 16h1v1h-1zM8 16h2v1h-2zM11 16h2v1h-2zM16 16h1v1h-1zM18 16h1v1h-1zM20 16h1v1h-1zM0 17h1v1h-1zM2 17h3v1h-3zM6 17h1v1h-1zM8 17h5v1h-5zM14 17h1v1h-1zM16 17h5v1h-5zM0 18h1v1h-1zM2 18h3v1h-3zM6 18h1v1h-1zM10 18h1v1h-1zM14 18h1v1h-1zM18 18h3v1h-3zM0 19h1v1h-1zM6 19h1v1h-1zM9 19h7v1h-7zM19 19h1v1h-1zM0 20h7v1h-7zM8 20h8v1h-8z"/><path class="lm" d="M0 0h7v1h-7zM8 0h3v1h-3zM12 0h1v1h-1zM14 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM14 1h1v1h-1zM20 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h3v1h-3zM14 2h1v1h-1zM16 2h3v1h-3zM20 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM14 3h1v1h-1zM16 3h3v1h-3zM20 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h3v1h-3zM14 4h1v1h-1zM16 4h3v1h-3zM20 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM11 5h1v1h-1zM14 5h1v1h-1zM20 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1... [truncated]
+      </div>
+      <figcaption><span><span class="dot g"></span>code in green light</span><span><span class="dot m"></span>code in red + blue light</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="section" aria-labelledby="how">
+    <h2 id="how">How it works</h2>
+    <ol class="steps">
+      <li><h3>Colours</h3><p>The sender draws a different QR code in each colour of the screen's light: green and magenta (two codes per frame), or red, green and blue (three).</p></li>
+      <li><h3>Separate</h3><p>On every frame the phone measures what its camera sees as black, green and magenta, then splits the picture back into one grey image per code.</p></li>
+      <li><h3>Read</h3><p>Web Workers read the codes in parallel with ZXing. A fountain code (Wirehair) means any set of about as many codes as the file has blocks rebuilds it, so a missed code never has to come round again.</p></li>
+      <li><h3>Verify</h3><p>The file is rebuilt and checked with SHA-256 before you save it. Text you typed on the sender shows up on the phone with a Copy button.</p></li>
+    </ol>
+  </section>
+
+  <section class="section use" aria-labelledby="use">
+    <h2 id="use">Using it</h2>
     <ol>
-      <li>Open <b>Send</b> on a computer and choose a file. Tap the code for full screen.</li>
+      <li>Open <b>Send</b> on a computer and choose a file, or paste text. Tap the code for full screen.</li>
       <li>Open <b>Receive</b> on a phone, start the camera, and hold it 20–30 cm from the screen (a stand helps).</li>
       <li>Wait for "SHA-256 verified ✓", then save the file.</li>
     </ol>
-    <p>If colour struggles (bright room, old phone), switch the sender to <b>black and white</b>. The receiver handles both.</p>
-  </div>
+    <p>If colour struggles (bright room, old phone), switch the sender to <b>black and white</b>. The receiver handles every mode without a setting.</p>
+  </section>
+
+  <section class="section" aria-labelledby="measured">
+    <h2 id="measured">Measured on a real phone</h2>
+    <div class="table-wrap" role="region" aria-labelledby="measured" tabindex="0">
+      <table>
+        <thead><tr><th>Mode</th><th>File</th><th class="n">Code</th><th class="n">fps</th><th class="n">Best time</th><th class="n">Air speed</th><th class="n">Runs</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Mode">red + green + blue</td><td data-label="File">851 KB JPEG photo</td><td data-label="Code" class="n">1000 B</td><td data-label="fps" class="n">20</td><td data-label="Best time" class="n">24.9 s</td><td data-label="Air speed" class="n"><b>34.7 KB/s</b></td><td data-label="Runs" class="n">2</td></tr>
+          <tr><td data-label="Mode">green + magenta</td><td data-label="File">1.29 MB JPEG photo</td><td data-label="Code" class="n">1000 B</td><td data-label="fps" class="n">20</td><td data-label="Best time" class="n">46.1 s</td><td data-label="Air speed" class="n">29.1 KB/s</td><td data-label="Runs" class="n">2</td></tr>
+          <tr><td data-label="Mode">green + magenta</td><td data-label="File">236 KB PNG screenshot</td><td data-label="Code" class="n">1000 B</td><td data-label="fps" class="n">20</td><td data-label="Best time" class="n">10.2 s</td><td data-label="Air speed" class="n">23.4 KB/s</td><td data-label="Runs" class="n">5</td></tr>
+          <tr><td data-label="Mode">black and white</td><td data-label="File">236 KB PNG screenshot</td><td data-label="Code" class="n">1000 B</td><td data-label="fps" class="n">20</td><td data-label="Best time" class="n">16.3 s</td><td data-label="Air speed" class="n">14.8 KB/s</td><td data-label="Runs" class="n">3</td></tr>
+          <tr><td data-label="Mode">green + magenta</td><td data-label="File">88 KB HTML (gzips to ~30 KB)</td><td data-label="Code" class="n">500–1000 B</td><td data-label="fps" class="n">15</td><td data-label="Best time" class="n">1.0 s</td><td data-label="Air speed" class="n">~31 KB/s</td><td data-label="Runs" class="n">13</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Laptop screen to phone camera, handheld; every run passed the SHA-256 check. Rows use different files, so compare within a file. The RGB row is a first result: 2 runs, 24.9–38.2 s. On the same 236 KB file, green + magenta beat black and white 1.6× on best run and 1.7× on median (5 + 3 runs).</p>
+  </section>
 </main>
-<footer>Huecast · built for the ILMUcode: Jom Bina Hackathon (build week 1–8 Dec 2026) · uses <a href="https://github.com/nayuki/QR-Code-generator">Nayuki QR Code generator</a> (MIT), <a href="https://github.com/Sec-ant/zxing-wasm">zxing-wasm</a> (MIT; ZXing C++, Apache-2.0) and <a href="https://github.com/kig/wirehair-wasm">wirehair-wasm</a> (MIT; Wirehair, BSD-3)</footer>
-</body></html>
+<footer class="site-footer">Huecast · built for the ILMUcode: Jom Bina Hackathon (build week 1–8 Dec 2026) · uses <a href="https://github.com/nayuki/QR-Code-generator">Nayuki QR Code generator</a> (MIT), <a href="https://github.com/Sec-ant/zxing-wasm">zxing-wasm</a> (MIT; ZXing C++, Apache-2.0) and <a href="https://github.com/kig/wirehair-wasm">wirehair-wasm</a> (MIT; Wirehair, BSD-3)</footer>
+</body>
+</html>

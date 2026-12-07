@@ -1,32 +1,53 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Huecast — receive</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css?v=16"></head><body><header><a href="./"><svg width="28" height="28" viewBox="-40 -10 480 420" aria-hidden="true"><circle cx="150" cy="200" r="130" fill="#36e07a"/><circle cx="250" cy="200" r="130" fill="#e040fb" style="mix-blend-mode:screen"/></svg>Huecast</a><nav><a href="send.html">Send</a><a href="receive.html" class="on">Receive</a></nav></header>
-<main>
-  <div class="panel">
-    <button id="start" type="button">Start camera</button>
-    <p id="status">Allow the camera, then point it at the sender's code.</p>
-    <div id="camera-controls" class="camera-controls" hidden></div>
-    <p class="version" data-version="16">Huecast receiver</p>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#23263b">
+<meta name="description" content="Read a Huecast stream with the phone camera and save the verified file.">
+<title>Huecast — receive</title>
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css?v=17">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="./"><svg class="mark" viewBox="-40 -10 480 420" aria-hidden="true"><circle class="g" cx="150" cy="200" r="130"/><circle class="m" cx="250" cy="200" r="130"/></svg>Huecast</a>
+  <nav class="site-nav" aria-label="Main"><a href="send.html">Send</a><a href="receive.html" aria-current="page">Receive</a></nav>
+</header>
+<main class="receive">
+  <h1 class="sr-only">Receive</h1>
+  <div class="camera"><video id="video" playsinline muted></video></div>
+  <div class="cam-actions"><button id="start" class="btn-primary btn-block" type="button">Start camera</button></div>
+  <div id="camera-controls" class="camera-controls" hidden></div>
+  <section class="panel status-panel" aria-label="Transfer">
     <div class="progress"><div id="bar"></div></div>
-    <p id="live" class="live"></p>
-    <p id="stats"></p>
+    <p id="status">Allow the camera, then point it at the sender's code.</p>
+    <p id="live"></p>
     <div id="result" hidden>
       <p id="verdict"></p>
       <div id="text-result" hidden>
-        <textarea id="received-text" rows="5" readonly></textarea>
-        <button id="copy-text" type="button">Copy text</button>
+        <textarea id="received-text" rows="5" readonly aria-label="Received text"></textarea>
+        <button id="copy-text" class="btn-primary btn-block" type="button">Copy text</button>
       </div>
-      <a id="download" href="#">Save file</a>
+      <a id="download" class="btn btn-primary btn-block" href="#">Save file</a>
     </div>
-  </div>
-  <div class="panel" id="results-panel">
-    <div class="row" style="justify-content:space-between;align-items:center">
-      <h2 style="margin:0;font-size:1.1rem">Results</h2>
-      <div class="row"><button id="copy-results" type="button">Copy results</button><button id="clear-results" type="button" class="secondary">Clear</button></div>
+    <details class="diag">
+      <summary>Camera and decoder details</summary>
+      <p id="stats"></p>
+      <p class="version" data-version="16">Huecast receiver</p>
+    </details>
+  </section>
+  <section class="results" id="results-panel" aria-labelledby="results-title">
+    <div class="row results-head">
+      <h2 id="results-title">Results</h2>
+      <div class="row"><button id="copy-results" type="button">Copy results</button><button id="clear-results" type="button">Clear</button></div>
     </div>
-    <p id="no-results" style="color:var(--muted);margin:.5rem 0 0">No finished transfers yet. Each one adds a row here.</p>
+    <p id="no-results">No finished transfers yet. Each one adds a row here.</p>
     <div class="table-wrap"><table id="results"><thead><tr><th>time</th><th>mode</th><th>code</th><th>size</th><th>took</th><th>file speed</th><th>air speed</th><th>codes</th><th>SHA</th></tr></thead><tbody></tbody></table></div>
-  </div>
-  <video id="video" playsinline muted></video>
+  </section>
 </main>
-<footer>Huecast · built for the ILMUcode: Jom Bina Hackathon (build week 1–8 Dec 2026) · uses <a href="https://github.com/nayuki/QR-Code-generator">Nayuki QR Code generator</a> (MIT), <a href="https://github.com/Sec-ant/zxing-wasm">zxing-wasm</a> (MIT; ZXing C++, Apache-2.0) and <a href="https://github.com/kig/wirehair-wasm">wirehair-wasm</a> (MIT; Wirehair, BSD-3)</footer>
+<footer class="site-footer">Huecast · built for the ILMUcode: Jom Bina Hackathon (build week 1–8 Dec 2026) · uses <a href="https://github.com/nayuki/QR-Code-generator">Nayuki QR Code generator</a> (MIT), <a href="https://github.com/Sec-ant/zxing-wasm">zxing-wasm</a> (MIT; ZXing C++, Apache-2.0) and <a href="https://github.com/kig/wirehair-wasm">wirehair-wasm</a> (MIT; Wirehair, BSD-3)</footer>
 <script type="module" src="js/receive.js?v=16"></script>
-</body></html>
+</body>
+</html>

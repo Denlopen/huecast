@@ -1,0 +1,638 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T17:12:05+00:00",
+  "title": "Design System: Huecast",
+  "extensions": {
+    "colorMeta": {
+      "channel-green": {
+        "role": "primary",
+        "displayName": "Channel Green",
+        "canonical": "#5ccb8e",
+        "cssVar": "--green",
+        "oklch": "oklch(76.1% 0.136 157)",
+        "tonalRamp": [
+          "#000f06",
+          "#012e18",
+          "#02502e",
+          "#047445",
+          "#1f9a60",
+          "#5cbc86",
+          "#9bdab3",
+          "#d5f9e2"
+        ]
+      },
+      "channel-magenta": {
+        "role": "secondary",
+        "displayName": "Channel Magenta",
+        "canonical": "#cf7fe0",
+        "cssVar": "--magenta",
+        "oklch": "oklch(71.6% 0.160 320)",
+        "tonalRamp": [
+          "#150319",
+          "#390e42",
+          "#621e6f",
+          "#883b98",
+          "#ac5ebc",
+          "#cd86dc",
+          "#e7b4f1",
+          "#fae7fe"
+        ]
+      },
+      "channel-red": {
+        "role": "tertiary",
+        "displayName": "Channel Red (RGB mode chip)",
+        "canonical": "#e0857f",
+        "cssVar": "--red",
+        "oklch": "oklch(71.2% 0.113 24)",
+        "tonalRamp": [
+          "#190404",
+          "#411413",
+          "#6e2726",
+          "#974440",
+          "#bd6560",
+          "#dd8c86",
+          "#f4b8b3",
+          "#fee9e7"
+        ]
+      },
+      "channel-blue": {
+        "role": "tertiary",
+        "displayName": "Channel Blue (RGB mode chip)",
+        "canonical": "#7fa2e6",
+        "cssVar": "--blue",
+        "oklch": "oklch(71.4% 0.107 263)",
+        "tonalRamp": [
+          "#040a1b",
+          "#132345",
+          "#264075",
+          "#405f9e",
+          "#6081c3",
+          "#85a5e2",
+          "#b2caf6",
+          "#e7effe"
+        ]
+      },
+      "green-tint": {
+        "role": "primary",
+        "displayName": "Deep Green Tint",
+        "canonical": "#2a4a43",
+        "cssVar": "--green-tint",
+        "oklch": "oklch(38.2% 0.040 179)",
+        "tonalRamp": [
+          "#050d0b",
+          "#172925",
+          "#2c4842",
+          "#486961",
+          "#698b82",
+          "#8eada5",
+          "#b9cfc9",
+          "#e5f2ee"
+        ]
+      },
+      "green-tint-hi": {
+        "role": "primary",
+        "displayName": "Deep Green Tint (hover)",
+        "canonical": "#31574e",
+        "cssVar": "--green-tint-hi",
+        "oklch": "oklch(42.5% 0.046 177)",
+        "tonalRamp": [
+          "#040d0b",
+          "#152a25",
+          "#284942",
+          "#446a61",
+          "#648c82",
+          "#8aaea4",
+          "#b6d0c9",
+          "#e4f2ee"
+        ]
+      },
+      "green-line": {
+        "role": "primary",
+        "displayName": "Green Outline",
+        "canonical": "#4e9c78",
+        "cssVar": "--green-line",
+        "oklch": "oklch(63.3% 0.096 162)",
+        "tonalRamp": [
+          "#000f07",
+          "#012d1c",
+          "#044f34",
+          "#1f7250",
+          "#469471",
+          "#72b695",
+          "#a7d6bd",
+          "#dbf6e8"
+        ]
+      },
+      "green-ink": {
+        "role": "primary",
+        "displayName": "Pale Green Ink",
+        "canonical": "#cdeedd",
+        "cssVar": "--green-ink",
+        "oklch": "oklch(92.1% 0.041 163)",
+        "tonalRamp": [
+          "#060d09",
+          "#192921",
+          "#2f483c",
+          "#4c695b",
+          "#6c8a7b",
+          "#91ad9e",
+          "#bbcfc4",
+          "#e6f2ec"
+        ]
+      },
+      "bad": {
+        "role": "tertiary",
+        "displayName": "Mismatch Rose",
+        "canonical": "#eba3b0",
+        "cssVar": "--bad",
+        "oklch": "oklch(78.8% 0.087 7)",
+        "tonalRamp": [
+          "#160609",
+          "#3b1920",
+          "#642f3b",
+          "#8a4b58",
+          "#af6c79",
+          "#d0919c",
+          "#eabbc3",
+          "#ffe8eb"
+        ]
+      },
+      "bad-tint": {
+        "role": "tertiary",
+        "displayName": "Mismatch Tint",
+        "canonical": "#46283a",
+        "cssVar": "--bad-tint",
+        "oklch": "oklch(32.2% 0.053 344)",
+        "tonalRamp": [
+          "#11080d",
+          "#301f29",
+          "#543848",
+          "#775569",
+          "#9a768a",
+          "#bb9aac",
+          "#dac1ce",
+          "#f8eaf2"
+        ]
+      },
+      "bad-line": {
+        "role": "tertiary",
+        "displayName": "Mismatch Outline",
+        "canonical": "#9a5468",
+        "cssVar": "--bad-line",
+        "oklch": "oklch(53.4% 0.095 3)",
+        "tonalRamp": [
+          "#16050a",
+          "#3c1722",
+          "#662c3e",
+          "#8d485c",
+          "#b2697d",
+          "#d38fa0",
+          "#ecbac6",
+          "#ffe8ed"
+        ]
+      },
+      "bg": {
+        "role": "neutral",
+        "displayName": "Slate-Indigo Ground",
+        "canonical": "#23263b",
+        "cssVar": "--bg",
+        "oklch": "oklch(27.6% 0.039 277)",
+        "tonalRamp": [
+          "#0a0b11",
+          "#222431",
+          "#3d4055",
+          "#5b5f78",
+          "#7c819a",
+          "#9fa3bb",
+          "#c5c8d9",
+          "#eceef8"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Raised Slate",
+        "canonical": "#2b2f48",
+        "cssVar": "--surface",
+        "oklch": "oklch(31.3% 0.045 276)",
+        "tonalRamp": [
+          "#090b12",
+          "#212433",
+          "#3c4058",
+          "#5a5f7b",
+          "#7b809e",
+          "#9ea3bf",
+          "#c4c8dc",
+          "#ebeefa"
+        ]
+      },
+      "surface-2": {
+        "role": "neutral",
+        "displayName": "Upper Slate",
+        "canonical": "#343955",
+        "cssVar": "--surface-2",
+        "oklch": "oklch(35.3% 0.049 276)",
+        "tonalRamp": [
+          "#090b13",
+          "#212434",
+          "#3b405a",
+          "#595f7e",
+          "#7a80a0",
+          "#9da3c1",
+          "#c3c8de",
+          "#ebeefb"
+        ]
+      },
+      "field": {
+        "role": "neutral",
+        "displayName": "Field Slate",
+        "canonical": "#262a41",
+        "cssVar": "--field",
+        "oklch": "oklch(29.2% 0.042 276)",
+        "tonalRamp": [
+          "#090b12",
+          "#212432",
+          "#3c4056",
+          "#5a607a",
+          "#7b819c",
+          "#9ea4bd",
+          "#c4c8db",
+          "#ebeef9"
+        ]
+      },
+      "camera": {
+        "role": "neutral",
+        "displayName": "Camera Slate",
+        "canonical": "#1c1f31",
+        "cssVar": "--camera",
+        "oklch": "oklch(24.5% 0.035 276)",
+        "tonalRamp": [
+          "#0a0b10",
+          "#222430",
+          "#3d4153",
+          "#5c6075",
+          "#7c8198",
+          "#9fa4b9",
+          "#c5c8d8",
+          "#eceef7"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#454b6b",
+        "cssVar": "--line",
+        "oklch": "oklch(42.1% 0.054 276)",
+        "tonalRamp": [
+          "#090a13",
+          "#202435",
+          "#3b405c",
+          "#585f80",
+          "#7980a3",
+          "#9ca3c4",
+          "#c3c8e0",
+          "#ebeefc"
+        ]
+      },
+      "line-soft": {
+        "role": "neutral",
+        "displayName": "Soft Hairline",
+        "canonical": "#3a3f5d",
+        "cssVar": "--line-soft",
+        "oklch": "oklch(37.7% 0.052 276)",
+        "tonalRamp": [
+          "#090a13",
+          "#212435",
+          "#3b405b",
+          "#595f7f",
+          "#7a80a2",
+          "#9da3c3",
+          "#c3c8df",
+          "#ebeefb"
+        ]
+      },
+      "control-line": {
+        "role": "neutral",
+        "displayName": "Control Line",
+        "canonical": "#7279a0",
+        "cssVar": "--control-line",
+        "oklch": "oklch(58.5% 0.060 276)",
+        "tonalRamp": [
+          "#090a14",
+          "#202337",
+          "#3a3f5f",
+          "#585e84",
+          "#7880a7",
+          "#9ca3c7",
+          "#c2c8e2",
+          "#eaeefd"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Lilac-Grey Text",
+        "canonical": "#bcc0d6",
+        "cssVar": "--text",
+        "oklch": "oklch(81.2% 0.031 277)",
+        "tonalRamp": [
+          "#0a0b10",
+          "#23242f",
+          "#3e4151",
+          "#5d6073",
+          "#7d8195",
+          "#a0a4b7",
+          "#c6c8d6",
+          "#eceef6"
+        ]
+      },
+      "text-strong": {
+        "role": "neutral",
+        "displayName": "Strong Lilac-Grey Text",
+        "canonical": "#dcdff0",
+        "cssVar": "--text-strong",
+        "oklch": "oklch(90.6% 0.023 278)",
+        "tonalRamp": [
+          "#0a0b0f",
+          "#23242c",
+          "#3f414d",
+          "#5e606f",
+          "#7f8191",
+          "#a2a4b2",
+          "#c7c8d3",
+          "#edeef4"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Lilac-Grey",
+        "canonical": "#a3a8c6",
+        "cssVar": "--muted",
+        "oklch": "oklch(73.8% 0.044 278)",
+        "tonalRamp": [
+          "#090b12",
+          "#222432",
+          "#3d4057",
+          "#5b5f7a",
+          "#7c809d",
+          "#9fa3be",
+          "#c4c8db",
+          "#eceef9"
+        ]
+      },
+      "stage": {
+        "role": "neutral",
+        "displayName": "Stage Black (QR stage only, exempt)",
+        "canonical": "#000",
+        "cssVar": "--stage",
+        "oklch": "oklch(0.0% 0.000 0)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Index h1 only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Index section headings and the Send page title."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "h2/h3; 1rem inside panels and step headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, 68-72ch max."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels, hints, step text, tables; muted."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Table headers, field notes, diagnostics, footer; muted."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Button and link-button labels."
+      }
+    },
+    "contrast": [
+      {
+        "pair": "text on bg",
+        "ratio": 8.25
+      },
+      {
+        "pair": "text on surface",
+        "ratio": 7.27
+      },
+      {
+        "pair": "text-strong on bg",
+        "ratio": 11.23,
+        "note": "ceiling"
+      },
+      {
+        "pair": "muted on surface",
+        "ratio": 5.6
+      },
+      {
+        "pair": "muted on surface-2",
+        "ratio": 4.82
+      },
+      {
+        "pair": "green-ink on green-tint",
+        "ratio": 7.81
+      },
+      {
+        "pair": "bad on bad-tint",
+        "ratio": 6.4
+      },
+      {
+        "pair": "magenta focus ring on bg",
+        "ratio": 5.5
+      },
+      {
+        "pair": "control-line on surface",
+        "ratio": 3.09,
+        "note": "non-text UI boundary"
+      }
+    ],
+    "shadows": [
+      {
+        "name": "chip-hairline",
+        "value": "inset 0 0 0 1px var(--line)",
+        "purpose": "Edge of the lilac-grey black-and-white mode chip. The only shadow in the system; no ambient or drop shadows."
+      }
+    ],
+    "focus": {
+      "value": "outline: 2px solid var(--magenta); outline-offset: 2px",
+      "purpose": "Every :focus-visible element."
+    },
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Index hero drift only."
+      },
+      {
+        "name": "hero-drift",
+        "value": "1.8s var(--ease-out) .3s both; transform translate(±34%, ±8%) → 0",
+        "purpose": "Green and magenta code layers converge once on index load, CSS-only, inside prefers-reduced-motion: no-preference. No motion on Send or Receive."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "hero-split",
+        "value": "760px"
+      },
+      {
+        "name": "send-split",
+        "value": "860px"
+      },
+      {
+        "name": "steps-4col",
+        "value": "1000px"
+      },
+      {
+        "name": "table-cards-below",
+        "value": "759px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Default Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Secondary actions: Receive link, Use sample text, Copy results, Clear.",
+      "html": "<button class=\"ds-btn\" type=\"button\">Use sample text</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--tap,44px);padding:0 var(--s4,1rem);border:1px solid var(--control-line,#7279a0);border-radius:var(--r2,10px);background:var(--surface-2,#343955);color:var(--text-strong,#dcdff0);font:600 1rem/1.2 system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif;cursor:pointer}.ds-btn:hover{border-color:var(--muted,#a3a8c6)}.ds-btn:focus-visible{outline:2px solid var(--magenta);outline-offset:2px}.ds-btn:disabled{opacity:.55;cursor:not-allowed}"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action per view: Send, Send text, Start camera, Save file. Dark green tint, never a solid green fill.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Send text</button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;min-height:var(--tap,44px);padding:0 var(--s4,1rem);border:1px solid var(--green-line,#4e9c78);border-radius:var(--r2,10px);background:var(--green-tint,#2a4a43);color:var(--green-ink,#cdeedd);font:600 1rem/1.2 system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif;cursor:pointer}.ds-btn-primary:hover{background:var(--green-tint-hi,#31574e);border-color:var(--green,#5ccb8e)}.ds-btn-primary:focus-visible{outline:2px solid var(--magenta);outline-offset:2px}"
+    },
+    {
+      "name": "Block Primary Button",
+      "kind": "button",
+      "refersTo": "button-block",
+      "description": "Full-width 52px primary action on Receive (Start camera, Copy text, Save file).",
+      "html": "<button class=\"ds-btn-block\" type=\"button\">Start camera</button>",
+      "css": ".ds-btn-block{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;padding:0 var(--s4,1rem);border:1px solid var(--green-line,#4e9c78);border-radius:var(--r2,10px);background:var(--green-tint,#2a4a43);color:var(--green-ink,#cdeedd);font:600 1.0625rem/1.2 system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif;cursor:pointer}.ds-btn-block:hover{background:var(--green-tint-hi,#31574e);border-color:var(--green,#5ccb8e)}.ds-btn-block:focus-visible{outline:2px solid var(--magenta);outline-offset:2px}"
+    },
+    {
+      "name": "Select Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Labelled select on Send (Colour, White border, Bytes per code, Frames per second).",
+      "html": "<label class=\"ds-label\">Frames per second<select class=\"ds-select\"><option>15</option><option selected>20</option></select></label>",
+      "css": ".ds-label{display:flex;flex-direction:column;gap:var(--s1,.25rem);font:400 .875rem/1.55 system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif;color:var(--muted,#a3a8c6)}.ds-select{appearance:none;-webkit-appearance:none;width:100%;min-height:var(--tap,44px);padding:0 2.25rem 0 var(--s3,.75rem);font:400 1rem system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif;color:var(--text-strong,#dcdff0);background:var(--field,#262a41) url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23a3a8c6' stroke-width='1.6'/%3E%3C/svg%3E\") no-repeat right .8rem center;border:1px solid var(--control-line,#7279a0);border-radius:var(--r2,10px);cursor:pointer}.ds-select:hover{border-color:var(--muted,#a3a8c6)}.ds-select:focus-visible{outline:2px solid var(--magenta);outline-offset:2px}"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Two-circle mark + name, then Send and Receive links; current page gets raised slate.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-brand\" href=\"#\"><svg width=\"28\" height=\"28\" viewBox=\"-40 -10 480 420\" aria-hidden=\"true\"><circle cx=\"150\" cy=\"200\" r=\"130\" fill=\"#5ccb8e\"/><circle cx=\"250\" cy=\"200\" r=\"130\" fill=\"#cf7fe0\" style=\"mix-blend-mode:screen\"/></svg>Huecast</a><a class=\"ds-nav-link\" href=\"#\" aria-current=\"page\">Send</a><a class=\"ds-nav-link\" href=\"#\">Receive</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:var(--s1,.25rem);padding:var(--s2,.5rem) var(--s4,1rem);background:var(--bg,#23263b);font-family:system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif}.ds-brand{display:flex;align-items:center;gap:var(--s2,.5rem);min-height:44px;margin-right:auto;color:var(--text-strong,#dcdff0);font-weight:700;font-size:1.125rem;text-decoration:none}.ds-nav-link{display:flex;align-items:center;min-height:var(--tap,44px);padding:0 var(--s3,.75rem);border-radius:var(--r2,10px);color:var(--muted,#a3a8c6);text-decoration:none;font-weight:500}.ds-nav-link:hover{color:var(--text-strong,#dcdff0)}.ds-nav-link[aria-current=page]{color:var(--text-strong,#dcdff0);background:var(--surface,#2b2f48)}.ds-nav a:focus-visible{outline:2px solid var(--magenta,#cf7fe0);outline-offset:2px}"
+    },
+    {
+      "name": "Mode Chips",
+      "kind": "chip",
+      "refersTo": "channel-green",
+      "description": "10px squares beside the Colour label showing which channels the selected mode uses.",
+      "html": "<span class=\"ds-chips\" aria-hidden=\"true\"><i class=\"ds-chip ds-g\"></i><i class=\"ds-chip ds-m\"></i></span>",
+      "css": ".ds-chips{display:inline-flex;gap:3px}.ds-chip{display:inline-block;width:10px;height:10px;border-radius:2px}.ds-g{background:var(--green,#5ccb8e)}.ds-m{background:var(--magenta,#cf7fe0)}"
+    },
+    {
+      "name": "Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Raised slate container for Send's two option groups and Receive's transfer readout. Flat, hairline edge.",
+      "html": "<section class=\"ds-panel\"><h2>What to send</h2><p>Choose a file or type some text to start.</p></section>",
+      "css": ".ds-panel{background:var(--surface,#2b2f48);border:1px solid var(--line-soft,#3a3f5d);border-radius:var(--r3,14px);padding:var(--s5,1.5rem);color:var(--text,#bcc0d6);font:400 1rem/1.55 system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif}.ds-panel h2{margin:0 0 var(--s4,1rem);font-size:1rem;font-weight:650;line-height:1.15;color:var(--text-strong,#dcdff0)}.ds-panel p{margin:0}"
+    },
+    {
+      "name": "Transfer Progress",
+      "kind": "custom",
+      "refersTo": "progress-fill",
+      "description": "8px progress track in a fixed-size contain:strict box; green fill is the only moving colour on Receive.",
+      "html": "<div class=\"ds-progress\"><div class=\"ds-bar\"></div></div><p class=\"ds-status\">Reading codes: 62%</p>",
+      "css": ".ds-progress{height:8px;border-radius:4px;background:var(--field,#262a41);overflow:hidden;contain:strict}.ds-bar{height:100%;width:62%;background:var(--green,#5ccb8e)}.ds-status{margin:var(--s3,.75rem) 0 0;color:var(--text-strong,#dcdff0);font:600 1rem/1.55 system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif;font-variant-numeric:tabular-nums}"
+    },
+    {
+      "name": "Verdict",
+      "kind": "custom",
+      "refersTo": "verdict-ok",
+      "description": "SHA-256 result box: green tint with a CSS-drawn check ring on success; bad tint with a CSS-drawn cross on mismatch.",
+      "html": "<p class=\"ds-verdict ds-ok\">SHA-256 verified. photo.jpg, 851 KB.</p><p class=\"ds-verdict ds-bad\">SHA-256 mismatch. Try again closer to the screen.</p>",
+      "css": ".ds-verdict{display:flex;gap:var(--s3,.75rem);align-items:flex-start;margin:0 0 var(--s3,.75rem);padding:var(--s4,1rem);border-radius:var(--r2,10px);border:1px solid;font:600 .875rem/1.55 system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif}.ds-verdict::before{content:\"\";flex:none;width:22px;height:22px;border-radius:50%;border:2px solid;background:center/100% 100% no-repeat}.ds-ok{background:var(--green-tint,#2a4a43);border-color:var(--green-line,#4e9c78);color:var(--green-ink,#cdeedd)}.ds-ok::before{border-color:var(--green,#5ccb8e);background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4.5 9.2l3 3 6-6.4' fill='none' stroke='%235ccb8e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E\")}.ds-bad{background:var(--bad-tint,#46283a);border-color:var(--bad-line,#9a5468);color:var(--bad,#eba3b0)}.ds-bad::before{border-color:var(--bad,#eba3b0);background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M6 6l6 6M12 6l-6 6' fill='none' stroke='%23eba3b0' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E\")}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Light, Split Into Channels",
+    "overview": "Every page is a dim slate-indigo room. The only things that glow are the code and two small channel colours, green and magenta, taken from the two-circle mark. Everything else is tonal slate, hairline borders, and soft lilac-grey text. Gentle contrast is the point. The one exception is the QR canvas and its full-screen stage, which get true black and full contrast because the camera needs them.\n\nThe site has to stay out of the decoder's way, so the system is plain on purpose: one stylesheet, the system font, no images, no web fonts, no blur, no shadows, no motion outside the index hero. Copy is plain direct English. The only proof is the measured numbers in README.md, always shown with their sample sizes.",
+    "keyCharacteristics": [
+      "Dark slate-indigo ground (never black or near-black); text never pure white.",
+      "Green and magenta as sparing accents only: focus, active and primary states, progress, mode indicator.",
+      "Flat tonal layering with 1px hairlines; no shadows, no blur.",
+      "System sans, tabular numerals in every readout and table.",
+      "Static HTML/CSS/vanilla JS, one CSS file, no build step, no extra requests."
+    ],
+    "rules": [
+      {
+        "name": "The Dim Room Rule",
+        "body": "The main surface is slate-indigo. Never black or near-black, never pure white text. Body text sits near 7:1, nothing above about 12:1.",
+        "section": "colors"
+      },
+      {
+        "name": "The Stage Exemption Rule",
+        "body": "The QR canvas and its full-screen stage (`--stage`) are the only high-contrast element on any page. Nothing else borrows their black or their white.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Lights Rule",
+        "body": "Green and magenta mark state, never area: active and primary states, progress, focus, mode indicator. No large saturated fills; primary buttons and the success verdict use the dark green tint, not the green.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Rule",
+        "body": "Every number readout (tables, status, live stats, counters) uses `font-variant-numeric: tabular-nums` so digits never jitter while a transfer runs.",
+        "section": "typography"
+      },
+      {
+        "name": "The No-Glow Rule",
+        "body": "No blur, no backdrop-filter, no drop or ambient shadows. Shadows and blur cost frame budget on the phone decoding the stream.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep the main surface `--bg` slate-indigo and text at `--text` / `--text-strong`: WCAG AA floor, body about 7:1, cap about 12:1; decorative hairlines about 3:1 and carrying no meaning.",
+      "**Do** give every focusable element the 2px magenta outline and every target at least `--tap` (44px).",
+      "**Do** keep motion on the index hero only, CSS-only (transform keyframes), inside `prefers-reduced-motion: no-preference`.",
+      "**Do** keep progress inside a fixed-size `contain: strict` box so updates never shift layout.",
+      "**Do** use the system font stack, one CSS file, static HTML/CSS/vanilla JS, no build step.",
+      "**Do** write plain direct English and show only README.md numbers, with their sample sizes."
+    ],
+    "donts": [
+      "**Don't** use black, near-black, or pure white anywhere except the QR canvas and its full-screen stage.",
+      "**Don't** use green, magenta, red or blue as large fills or backgrounds.",
+      "**Don't** use blur, backdrop-filter, heavy box-shadow, large images, web fonts or extra requests.",
+      "**Don't** add JS-driven or layout-shifting animation, or any motion on Send and Receive.",
+      "**Don't** invent testimonials, customers, users or stats."
+    ]
+  }
+}
