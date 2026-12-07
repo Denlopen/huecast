@@ -1,5 +1,7 @@
 # Huecast
 
+> **Team submission and live site: [github.com/mannnfiqq/huecast](https://github.com/mannnfiqq/huecast) · <https://mannnfiqq.github.io/huecast/>.** This copy is the author's mirror and may lag behind.
+
 **Send a file through light, two QR codes at a time.**
 
 Live: <https://mannnfiqq.github.io/huecast/>. Open **Send** on a computer and **Receive** on a phone.
