@@ -69,7 +69,7 @@ All three are vendored in `vendor/` so the app works offline. Everything else is
 
 - The colour-channel idea, and the lessons about it (calibrate on every frame, dim the white border, keep one large code rather than a grid, green + magenta survives phone video better than RGB), come from the author's own earlier experiments.
 - Huecast is a fresh implementation written during the ILMUcode: Jom Bina Hackathon build week (1–8 Dec 2026), with its own file format and colour calibration.
-- **AI assistance:** Built with an AI coding assistant, which wrote most of the code and the automated tests under my direction; the idea, design decisions, real-device testing and measurements are mine.
+- **AI assistance:** Code written with an AI coding assistant under our direction; the idea, decisions and all real-phone testing are by our team.
 
 ## Licence
 
