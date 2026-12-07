@@ -1,0 +1,3 @@
+qrcodegen.mjs: QR Code generator library (TypeScript, compiled), Copyright (c) Project Nayuki, MIT (qrcodegen.LICENSE), npm package nayuki-qr-code-generator 1.8.0.
+zxing-reader.js, zxing_reader.wasm: zxing-wasm 3.1.8 by Ze-Zheng Wu (Sec-ant), MIT (zxing-wasm.LICENSE); contains ZXing C++ (https://github.com/zxing-cpp/zxing-cpp), Apache License 2.0.
+wirehair.mjs, wirehair_core.mjs: wirehair-wasm 1.0.5 by Ilmari Heikkinen (kig), MIT; contains Wirehair by Christopher A. Taylor (https://github.com/catid/wirehair), BSD 3-Clause.

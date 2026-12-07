@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Huecast — files through light, in colour</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css?v=16"></head><body><header><a href="./"><svg width="28" height="28" viewBox="-40 -10 480 420" aria-hidden="true"><circle cx="150" cy="200" r="130" fill="#36e07a"/><circle cx="250" cy="200" r="130" fill="#e040fb" style="mix-blend-mode:screen"/></svg>Huecast</a><nav><a href="send.html">Send</a><a href="receive.html">Receive</a></nav></header>
+<main>
+  <div class="panel">
+    <h1 style="margin-top:0">Send a file through light, two QR codes at a time.</h1>
+    <p>Huecast shows a file as a stream of QR codes. In <b>green + magenta</b> mode, every frame carries two codes at once: one in the screen's green light and one in its red + blue light. A phone camera pulls the colours apart and reads both. No network, no app, no pairing. The file is checked with SHA-256 when it arrives.</p>
+    <p class="big"><a href="send.html">Send (on a computer)</a><a href="receive.html">Receive (on a phone)</a></p>
+  </div>
+  <div class="panel">
+    <h2 style="margin-top:0">How to use</h2>
+    <ol>
+      <li>Open <b>Send</b> on a computer and choose a file. Tap the code for full screen.</li>
+      <li>Open <b>Receive</b> on a phone, start the camera, and hold it 20–30 cm from the screen (a stand helps).</li>
+      <li>Wait for "SHA-256 verified ✓", then save the file.</li>
+    </ol>
+    <p>If colour struggles (bright room, old phone), switch the sender to <b>black and white</b>. The receiver handles both.</p>
+  </div>
+</main>
+<footer>Huecast · built for the ILMUcode: Jom Bina Hackathon (build week 1–8 Dec 2026) · uses <a href="https://github.com/nayuki/QR-Code-generator">Nayuki QR Code generator</a> (MIT), <a href="https://github.com/Sec-ant/zxing-wasm">zxing-wasm</a> (MIT; ZXing C++, Apache-2.0) and <a href="https://github.com/kig/wirehair-wasm">wirehair-wasm</a> (MIT; Wirehair, BSD-3)</footer>
+</body></html>
