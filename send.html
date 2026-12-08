@@ -4,47 +4,51 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#23263b">
+<meta name="theme-color" content="#22252d">
 <meta name="description" content="Show a file or text as colour QR codes for a phone to read.">
 <title>Huecast — send</title>
 <link rel="icon" href="favicon.svg">
-<link rel="stylesheet" href="style.css?v=17">
+<link rel="stylesheet" href="style.css?v=18">
 </head>
 <body>
-<header class="site-header">
+<header class="site-header"><div class="in">
   <a class="brand" href="./"><svg class="mark" viewBox="-40 -10 480 420" aria-hidden="true"><circle class="g" cx="150" cy="200" r="130"/><circle class="m" cx="250" cy="200" r="130"/></svg>Huecast</a>
-  <nav class="site-nav" aria-label="Main"><a href="send.html" aria-current="page">Send</a><a href="receive.html">Receive</a></nav>
-</header>
+  <nav class="site-nav" aria-label="Main"><a href="./#how" class="how">How it works</a><a href="send.html" aria-current="page">Send</a><a href="receive.html">Receive</a></nav>
+</div></header>
 <main>
   <div class="page-head">
     <h1>Send</h1>
     <p>Choose what to send, then tap the code for full screen. On the phone, open Receive.</p>
   </div>
   <div class="send-grid">
-    <section class="panel source" aria-labelledby="what">
-      <h2 id="what">What to send</h2>
-      <label>File<input id="file" type="file"></label>
-      <div class="text-send">
-        <label for="text">Or type or paste text</label>
-        <textarea id="text" rows="4" placeholder="A message, a link, a password, notes… (Ctrl+Enter to send)"></textarea>
-        <div class="row"><button id="send-text" class="btn-primary" type="button">Send text</button><button id="sample" type="button">Use sample text</button><span id="text-count" class="hint"></span></div>
-      </div>
-    </section>
-    <section class="panel" aria-labelledby="how-show">
-      <h2 id="how-show">How to show it</h2>
-      <div class="fields">
-        <label class="mode wide"><span class="label-line">Colour<span class="mode-chips" aria-hidden="true"><i class="c-r"></i><i class="c-g"></i><i class="c-m"></i><i class="c-b"></i><i class="c-w"></i></span></span><select id="mode"><option value="gm" selected>green + magenta (2 codes per frame)</option><option value="rgb">red + green + blue (3 codes per frame)</option><option value="bw">black and white (1 code)</option></select></label>
-        <label class="wide">White border<select id="border"><option value="255">100%</option><option value="188" selected>50% (dimmer)</option></select><span class="field-note">50% keeps phone cameras from overexposing.</span></label>
-        <label>Bytes per code<select id="bytes"><option>300</option><option>500</option><option>800</option><option selected>1000</option></select></label>
-        <label>Frames per second<select id="fps"><option>10</option><option>12</option><option>15</option><option selected>20</option><option>30</option></select></label>
-      </div>
-    </section>
+    <div class="controls">
+      <section class="card source" aria-labelledby="what">
+        <h2 id="what">What to send</h2>
+        <label>File<input id="file" type="file"></label>
+        <div class="text-send">
+          <label for="text">Or type or paste text</label>
+          <textarea id="text" rows="4" placeholder="A message, a link, a password, notes… (Ctrl+Enter to send)"></textarea>
+          <div class="row"><button id="send-text" class="btn-primary" type="button">Send text</button><button id="sample" type="button">Use sample text</button><span id="text-count" class="hint"></span></div>
+        </div>
+      </section>
+      <section class="card" id="how-show-card" aria-labelledby="how-show">
+        <h2 id="how-show">How to show it</h2>
+        <div class="fields">
+          <label class="mode wide"><span class="label-line">Colour<span class="mode-chips" aria-hidden="true"><i class="chip r"></i><i class="chip g"></i><i class="chip m"></i><i class="chip b"></i><i class="chip w"></i></span></span><select id="mode"><option value="gm" selected>green + magenta (2 codes)</option><option value="rgb">red + green + blue (3 codes)</option><option value="bw">black and white (1 code)</option></select><span class="field-note">Codes per frame. Black and white suits bright rooms and older phones.</span></label>
+          <label class="wide">White border<select id="border"><option value="255">100%</option><option value="188" selected>50% (dimmer)</option></select><span class="field-note">50% keeps phone cameras from overexposing.</span></label>
+          <label>Bytes per code<select id="bytes"><option>300</option><option>500</option><option>800</option><option selected>1000</option></select></label>
+          <label>Frames per second<select id="fps"><option>10</option><option>12</option><option>15</option><option selected>20</option><option>30</option></select></label>
+        </div>
+        <p id="status">Choose a file or type some text to start.</p>
+      </section>
+    </div>
+    <div>
+      <div id="stage"><canvas id="qr" width="16" height="16" title="Tap for full screen"></canvas></div>
+      <p class="stage-hint">Tap the code for full screen, tap again to leave.</p>
+    </div>
   </div>
-  <p id="status" class="readout">Choose a file or type some text to start.</p>
-  <div id="stage"><canvas id="qr" width="16" height="16" title="Tap for full screen"></canvas></div>
-  <p class="stage-hint">Tap the code for full screen, tap again to leave.</p>
 </main>
-<footer class="site-footer">Huecast · built for the ILMUcode: Jom Bina Hackathon (build week 1–8 Dec 2026) · uses <a href="https://github.com/nayuki/QR-Code-generator">Nayuki QR Code generator</a> (MIT), <a href="https://github.com/Sec-ant/zxing-wasm">zxing-wasm</a> (MIT; ZXing C++, Apache-2.0) and <a href="https://github.com/kig/wirehair-wasm">wirehair-wasm</a> (MIT; Wirehair, BSD-3)</footer>
+<footer class="site-footer"><p>Huecast · built for the ILMUcode: Jom Bina Hackathon (build week 1–8 Dec 2026) · uses <a href="https://github.com/nayuki/QR-Code-generator">Nayuki QR Code generator</a> (MIT), <a href="https://github.com/Sec-ant/zxing-wasm">zxing-wasm</a> (MIT; ZXing C++, Apache-2.0) and <a href="https://github.com/kig/wirehair-wasm">wirehair-wasm</a> (MIT; Wirehair, BSD-3)</p></footer>
 <script type="module" src="js/send.js?v=16"></script>
 </body>
 </html>

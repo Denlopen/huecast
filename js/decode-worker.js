@@ -122,6 +122,7 @@ function blend(prev, next) {
  * plane 1 = magenta code (gm) or red code (rgb), plane 2 = blue code (rgb only).
  * Returns null when there's nothing for this plane (e.g. plane 2 without rgb).
  */
+
 function makePlane(rgba, n, plane) {
   const measured = calibrate(rgba, n);
   cal = measured ? blend(cal, measured) : null;
